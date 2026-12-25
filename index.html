@@ -355,7 +355,11 @@ footer{background:#030606}.footer-socials a:hover{box-shadow:0 8px 25px #0009,0 
 <section class="container" id="contact">
   <span class="label">Contact</span>
   <h2>Let's Connect</h2>
- <div class="contact-grid">
+ <div class=".contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px; /* adds space both side-to-side and top-to-bottom */
+}
   <div class="card">
     <h3>Email</h3>
     <p class="desc">For public creative or project inquiries, send me an email.</p>
@@ -373,7 +377,7 @@ footer{background:#030606}.footer-socials a:hover{box-shadow:0 8px 25px #0009,0 
 </div>
     <div class="card">
       <h3>Quick Links</h3>
-      <p><a href="#projects">Projects</a> · <a href="#photos">Photos</a> · <a href="#social">Social</a></p>
+      <p><a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#social">Social</a></p>
     </div>
   </div>
 </section>
